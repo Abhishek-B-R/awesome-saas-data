@@ -1,0 +1,13 @@
+name: "BulkPublish"
+description: "BulkPublish manages social media accounts in one place. It schedules and publishes posts to 15 social networks from one calendar, with a shared inbox, comment replies and analytics, and offers an API plus an open-source MCP server and agent skills for AI assistants."
+source_url: "https://www.bulkpublish.com/"
+category: "Social Media Tools"
+tags:
+  - "freemium"
+  - "analytics"
+  - "api"
+  - "mcp"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bulkpublish.com.ico"
+markdown: "## Pricing\n\nFreemium. Free plan with 3 accounts; Pro $13.99 a month, Business $39.99 a month and Agency $149.99 a month, lower when billed yearly.\n\n## Links\n\n- Website: <https://www.bulkpublish.com/>\n- AI Toolkit (MCP server and agent skills, MIT): <https://github.com/bulkpublish/bulkpublish-ai-toolkit>\n"
+updated_at: "2026-12-17 10:00"
