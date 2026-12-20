@@ -1,0 +1,10 @@
+name: "Marly"
+description: "AI clip generator for streamers and video creators: upload a long video or stream, or paste a Twitch, Kick or TikTok VOD link, then review AI-picked vertical 9:16 clips with captions burned in (up to 60fps) and the reason each was picked, and download MP4s. Usable without an account; paid plans from $9/mo."
+source_url: "https://marly.studio/"
+category: "Creator Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/marly.studio.ico"
+markdown: "## Pricing\n\nFreemium. Guests can use it without an account: 3 jobs a week, 1 at a time, up to 1 hour per source. The free plan with Google sign-in gives 3 hours of source media a week (10 jobs). Plus is $9/mo (8 hours a week), Pro $19/mo (18 hours) and Studio $49/mo (50 hours). Free exports carry a watermark; paid plans remove it. Link import is best effort, and YouTube links are paused for now.\n\n## Links\n\n- Website: <https://marly.studio/>\n- Pricing: <https://marly.studio/pricing>\n"
+updated_at: "2026-12-20 17:45"
