@@ -1,5 +1,5 @@
 name: "60db"
-description: "AI voice platform with streaming text to speech in 30 languages (500+ voices), real-time speech to text with diarization, voice cloning and SIP telephony for voice agents. Freemium with paid plans."
+description: "AI voice platform with text to speech and speech to text in 40+ languages, a library of about 250 voices, real-time transcription with diarization, voice cloning and SIP telephony for voice agents. Freemium with paid plans."
 source_url: "https://60db.ai/"
 featured: false
 category: "AI Voice Agents"
@@ -12,14 +12,14 @@ icon_url: "https://icons.duckduckgo.com/ip3/60db.ai.ico"
 markdown: |-
   ## Overview
 
-  60db is an AI voice platform for developers. Text to speech offers 500+ voices in 30 languages with streaming under 200 ms. Speech to text covers 40+ languages in real time and from files, with speaker diarization. It also offers voice cloning, Smriti memory for agents, Judge (a decision model API) and telephony with phone numbers and SIP trunking. There is a REST and WebSocket API and a hosted MCP server.
+  60db is an AI voice platform for developers. Text to speech and speech to text cover 40+ languages, and the voice library has about 250 voices. Speech to text works in real time and from files, with speaker diarization. It also offers voice cloning, Smriti memory for agents, Judge (a decision model API) and telephony with phone numbers and SIP trunking. There is a REST and WebSocket API and a hosted MCP server.
 
   ## Pricing
 
-  Freemium. A free plan includes 3,000 credits; paid plans start at $6 per month.
+  Freemium. A free plan includes 3,000 credits a month with no card; paid plans start at $6 a month (Starter), with Creator at $22 and Pro at $99 a month.
 
   ## Links
 
   - Website: <https://60db.ai/>
   - Docs: <https://docs.60db.ai/>
-updated_at: "2026-12-20 17:00"
+updated_at: "2026-12-21 10:00"
